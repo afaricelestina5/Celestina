@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ICT Directorate Service Request | KsTU</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <!-- Logo placeholder: put your logo file at assets/logo.jpg -->
+    <img src="assets/logo.png" alt="KsTU Logo" class="logo">
+    <div class="brand">
+      <h1>Kumasi Technical University</h1>
+      <small>ICT Directorate – Service Request Form</small>
+    </div>
+  </header>
+
+  <main class="form-wrap">
+    <form class="card" action="submit_request.php" method="POST" enctype="multipart/form-data" autocomplete="on">
+      <h2>Submit Your Request</h2>
+
+      <!-- HONEYPOT anti-spam field (keep hidden) -->
+      <input type="text" name="website" style="display:none">
+
+      <div class="grid">
+        <div>
+          <label class="label" for="fullname">Full Name *</label>
+          <input class="input" type="text" name="fullname" id="fullname" placeholder="e.g., Ama K. Mensah" required>
+        </div>
+
+        <div>
+          <label class="label" for="phone">Phone Number *</label>
+          <input class="input" type="tel" name="phone" id="phone" placeholder="+233 54 123 4567" required>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div>
+          <label class="label" for="email">Email *</label>
+          <input class="input" type="email" name="email" id="email" placeholder="yourname@kstu.edu.gh" required>
+        </div>
+
+        <div>
+          <label class="label" for="office">Office / Department *</label>
+          <input class="input" type="text" name="office" id="office" placeholder="e.g., Registrar's Office" required>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div>
+          <label class="label" for="requestType">Request Type *</label>
+          <select class="select" name="requestType" id="requestType" required>
+            <option value="">-- Select request type --</option>
+            <option>Network Issues</option>
+            <option>Hardware Repair</option>
+            <option>Software Installation</option>
+            <option>Account/Email Support</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div>
+          <label class="label" for="serviceTime">Preferred Service Time *</label>
+          <input class="input" type="datetime-local" name="serviceTime" id="serviceTime" required>
+        </div>
+      </div>
+
+      <div>
+        <label class="label" for="request">Your Request *</label>
+        <textarea class="textarea" name="request" id="request" rows="5" placeholder="Describe the issue, location, device, error messages, etc." required></textarea>
+      </div>
+
+      <div class="grid">
+        <div>
+          <label class="label" for="attachments">Attachments (optional; PDF, DOC, PNG, JPG; max 5 MB)</label>
+          <input class="file" type="file" name="attachments" id="attachments" accept=".pdf,.doc,.docx,.png,.jpg,.jpeg">
+        </div>
+        <div>
+          <label class="label" for="priority">Priority</label>
+          <select class="select" name="priority" id="priority">
+            <option>Normal</option>
+            <option>High</option>
+            <option>Urgent</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="btn btn-primary" type="submit">Submit Request</button>
+        <a class="btn btn-secondary" href="index.html">Back to Home</a>
+        <span class="small">You will be redirected to a confirmation page after submission.</span>
+      </div>
+    </form>
+  </main>
+
+  <footer class="footer">
+    &copy; 2025 Kumasi Technical University – ICT Directorate
+  </footer>
+</body>
+</html>
